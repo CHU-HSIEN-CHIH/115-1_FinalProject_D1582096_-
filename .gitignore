@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private Wi-Fi and MQTT credentials
+wifi_config.py
