@@ -168,15 +168,15 @@ uv run src/main.py
 
 ### 參考資料
 
-1. 周永振老師，115-1 基礎程式設計（一）課堂教材及示範程式。
-2. [MicroPython — Quick reference for the ESP32](https://docs.micropython.org/en/latest/esp32/quickref.html)
-3. [OASIS — MQTT Version 3.1.1](https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html)
-4. [Eclipse Mosquitto — Documentation](https://mosquitto.org/documentation/)
-5. [MQTT Explorer](https://mqtt-explorer.com/)
-6. [Node-RED — MQTT Recipes](https://cookbook.nodered.org/mqtt/)
-7. [Node-RED Dashboard — node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard)
-8. [Astral uv — Locking and syncing](https://docs.astral.sh/uv/concepts/projects/sync/)
-9. [Eclipse Paho MQTT Python Client](https://eclipse.dev/paho/files/paho.mqtt.python/html/)
+
+1. [MicroPython — Quick reference for the ESP32](https://docs.micropython.org/en/latest/esp32/quickref.html)
+2. [OASIS — MQTT Version 3.1.1](https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html)
+3. [Eclipse Mosquitto — Documentation](https://mosquitto.org/documentation/)
+4. [MQTT Explorer](https://mqtt-explorer.com/)
+5. [Node-RED — MQTT Recipes](https://cookbook.nodered.org/mqtt/)
+6. [Node-RED Dashboard — node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard)
+7. [Astral uv — Locking and syncing](https://docs.astral.sh/uv/concepts/projects/sync/)
+8. [Eclipse Paho MQTT Python Client](https://eclipse.dev/paho/files/paho.mqtt.python/html/)
 
 ### AI 使用聲明
 
