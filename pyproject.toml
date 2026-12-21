@@ -1,0 +1,6 @@
+[project]
+name = "dorm-humidity-monitor"
+version = "1.0.0"
+description = "MQTT temperature and humidity monitoring and CSV analysis"
+requires-python = ">=3.10"
+dependencies = ["paho-mqtt==2.1.0"]
